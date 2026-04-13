@@ -1,0 +1,222 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, #000, #35ffd3, #000);
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: center;
+    padding: 2rem;
+}
+
+.card-topo {
+    width: 100%;
+    max-width: 1100px;
+    background: #2bb8a5;
+    border-radius: 2rem;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+/* EFEITO VERMELHO */
+.card-topo::before {
+    content: "";
+    position: absolute;
+    width: 200%;
+    height: 200%;
+    background: red;
+    top: -50%;
+    left: -50%;
+    transform: rotate(25deg);
+    opacity: 0.3;
+}
+
+/* NAV */
+.topo {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* BOTÃO */
+.btn {
+    border: 1px solid black;
+    background: transparent;
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    margin-top: 2rem;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: clamp(4rem, 10vw, 8rem);
+    color: rgba(0,0,0,0.7);
+}
+
+/* IMAGEM */
+.tyler-img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 30%;
+}
+
+/* INFO */
+.info {
+    max-width: 250px;
+}
+
+/* ÁLBUNS */
+.albums {
+    text-align: center;
+    padding: 3rem 1rem;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* CARD */
+.polaroid {
+    background: white;
+    padding: 0.8rem;
+    border-radius: 10px;
+    width: 150px;
+    text-decoration: none;
+    color: black;
+    transform: rotate(-5deg);
+    transition: 0.3s;
+}
+
+.polaroid img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+/* VARIAÇÃO */
+.polaroid:nth-child(even) {
+    transform: rotate(5deg);
+}
+
+/* HOVER */
+.polaroid:hover {
+    transform: scale(1.1) rotate(0);
+}
+
+/* HISTÓRIA */
+.historia {
+    display: flex;
+    justify-content: center;
+    padding: 4rem 1rem;
+}
+
+/* CAIXA */
+.box-historia {
+    position: relative;
+    max-width: 800px;
+    background: linear-gradient(135deg, #eede00, #1a0000);
+    border-radius: 20px;
+    padding: 2.5rem;
+    overflow: visible;
+    box-shadow: 0 0 40px rgba(0, 80, 80, 0.4);
+}
+
+/* EFEITO VERMELHO ESTILO ARTE */
+
+
+/* CONTEÚDO */
+.conteudo {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+}
+
+/* TÍTULO */
+.box-historia h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* TEXTO */
+.box-historia p {
+    margin-bottom: 1rem;
+    color: #ccc;
+    z-index: 5;
+}
+
+/* IMAGEM SAINDO DA CAIXA */
+.tyler-out {
+    position: absolute;
+    right: -40px;
+    bottom: -20px;
+    width: 250px;
+    z-index: 3;
+    transform: rotate(-5deg);
+    transition: 0.3s;
+}
+
+/* HOVER (fica mais viva) */
+.box-historia:hover .tyler-out {
+    transform: rotate(0deg) transition(1.05);
+}
+
+@media (max-width: 768px) {
+
+    .tyler-img {
+        position: relative;
+        width: 60%;
+        margin: 1rem auto;
+        display: block;
+    }
+
+    .hero {
+        text-align: center;
+    }
+
+    .info {
+        margin: auto;
+    }
+
+    .btn {
+        width: 100%;
+        margin-top: 10px;
+    }
+    /* RESPONSIVO */
+
+
+    .box-historia {
+        text-align: center;
+        padding: 2rem 1.5rem;
+    }
+
+    .conteudo {
+        z-index: 9;
+        max-width: 100%;
+    }
+
+    .tyler-out {
+        position: relative;
+        right: 0;
+        bottom: 0;
+        margin-top: 2rem;
+        width: 50%;
+        margin-left: 5%;
+    }
+}
